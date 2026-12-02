@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "node \"${PLUGIN_ROOT}/hooks/maya-mode.js\" session-start || exit 0",
+        "powershell": "if (Get-Command node -ErrorAction SilentlyContinue) { node \"$env:PLUGIN_ROOT/hooks/maya-mode.js\" session-start }",
+        "timeoutSec": 5
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "node \"${PLUGIN_ROOT}/hooks/maya-mode.js\" prompt || exit 0",
+        "powershell": "if (Get-Command node -ErrorAction SilentlyContinue) { node \"$env:PLUGIN_ROOT/hooks/maya-mode.js\" prompt }",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}

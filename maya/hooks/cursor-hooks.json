@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "node \"MAYA_DIR/hooks/maya-mode.js\" session-start",
+        "timeout": 5
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "node \"MAYA_DIR/hooks/maya-mode.js\" prompt",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "like-maya-the-boss",
+  "version": "0.1.0",
+  "description": "Boss mode for every AI coding agent. Every task runs through boss → 2-3 leads → 2-3 workers each; the main agent touches no file. Levels lite, full, ultra.",
+  "author": {
+    "name": "Ashwani Arya",
+    "url": "https://github.com/ashwaniarya"
+  },
+  "hooks": "./hooks/claude-codex-hooks.json"
+}

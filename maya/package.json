@@ -1,0 +1,11 @@
+{
+  "name": "like-maya-the-boss",
+  "version": "0.1.0",
+  "description": "Boss mode for every AI coding agent: boss → 2-3 leads → 2-3 workers each, every task delegated, evidence before done.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test hooks/ scripts/ bench/grade.test.js",
+    "build": "node scripts/build-agents-md.js",
+    "install-hooks": "node scripts/install.js"
+  }
+}
