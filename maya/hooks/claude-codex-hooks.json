@@ -1,0 +1,53 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/maya-mode.js\" session-start",
+            "timeout": 5,
+            "statusMessage": "Maya: loading boss mode"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/maya-mode.js\" prompt",
+            "timeout": 5,
+            "statusMessage": "Maya: checking level"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/maya-mode.js\" subagent",
+            "timeout": 5,
+            "statusMessage": "Maya: briefing worker"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/maya-mode.js\" subagent-stop",
+            "timeout": 5,
+            "statusMessage": "Maya: recording agent metrics"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "like-maya-the-boss",
+  "version": "0.1.0",
+  "description": "Boss mode for every AI coding agent. Every task runs through boss → 2-3 leads → 2-3 workers each; the main agent touches no file. Levels lite, full, ultra.",
+  "author": {
+    "name": "Ashwani Arya",
+    "url": "https://github.com/ashwaniarya"
+  },
+  "homepage": "https://github.com/ashwaniarya/effective-agent",
+  "repository": "https://github.com/ashwaniarya/effective-agent",
+  "license": "MIT",
+  "keywords": ["delegation", "subagents", "orchestration", "productivity"],
+  "skills": "./skills/",
+  "hooks": "./hooks/claude-codex-hooks.json",
+  "interface": {
+    "displayName": "Maya the Boss",
+    "shortDescription": "Delegation mode: boss, leads, workers",
+    "longDescription": "The main agent becomes a boss that briefs 2-3 leads, each lead runs 2-3 workers, every fan-out in one message, evidence before done.",
+    "developerName": "Ashwani Arya",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Lifecycle hooks"],
+    "websiteURL": "https://github.com/ashwaniarya/effective-agent",
+    "defaultPrompt": [
+      "Run this task like Maya: split it into lanes and delegate.",
+      "/maya ultra",
+      "/maya off"
+    ],
+    "brandColor": "#1f2937"
+  }
+}

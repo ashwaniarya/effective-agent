@@ -32,3 +32,9 @@ Install the risk-flag hook from https://github.com/ashwaniarya/effective-agent
 | Hook | What it does |
 |------|--------------|
 | [risk-flag](hooks/risk-flag) | Blocks deploys, prod data changes, payments, releases and hard resets until the agent writes 🟥 / 🟧 / 🟨 risk, blast radius, undo, and waits for your OK. Works even in bypass mode. |
+
+## Maya the Boss
+
+Your agent stops doing the work itself. It splits each task into lanes, briefs leads and workers in one message, and checks their evidence before it says "done". Works with Claude Code, Codex, Cursor, OpenCode, Gemini and Copilot CLI.
+
+**[Install and details: maya/README.md →](maya/README.md)**
